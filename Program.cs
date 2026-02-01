@@ -79,12 +79,12 @@ namespace LegoDimensionsNFC
 
                 // Output Formatting
                 Console.WriteLine($"\n--- NFC COMMANDS FOR {charInfo.ToUpper()} ---");
-                Console.WriteLine($"[Page 03] A2:03:E1101200");
-                Console.WriteLine($"[Page 26] A2:26:00000000");
-                Console.WriteLine($"[Page 27] A2:27:00000000");
-                Console.WriteLine($"[Page 24] A2:24:{page36}");
-                Console.WriteLine($"[Page 25] A2:25:{page37}");
-                Console.WriteLine($"[Page 2B] A2:2B:{pwd}");
+                Console.WriteLine($"[Page 03] A2:03:E1 10 12 00");
+                Console.WriteLine($"[Page 26] A2:26:00 00 00 00");
+                Console.WriteLine($"[Page 27] A2:27:00 00 00 00");
+                Console.WriteLine($"[Page 24] A2:24:{page36.Substring(0, 2)} {page36.Substring(2, 2)} {page36.Substring(4, 2)} {page36.Substring(6, 2)}");
+                Console.WriteLine($"[Page 25] A2:25:{page37.Substring(0, 2)} {page37.Substring(2, 2)} {page37.Substring(4, 2)} {page37.Substring(6, 2)}");
+                Console.WriteLine($"[Page 2B] A2:2B:{pwd.Substring(0, 2).Substring(0, 2)} {pwd.Substring(2, 2)} {pwd.Substring(4, 2)} {pwd.Substring(6, 2)}");
                 Console.WriteLine("------------------------------------------");
             }
 
